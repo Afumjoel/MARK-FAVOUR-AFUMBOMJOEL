@@ -1,1 +1,1 @@
-## colaboratio between fonjah mark favour and afumbom joel
+## colaboration between fonjah mark favour and afumbom joel
